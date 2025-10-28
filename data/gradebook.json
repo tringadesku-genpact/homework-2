@@ -1,0 +1,57 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Tringa Desku"
+    },
+    {
+      "id": 2,
+      "name": "Adea Berisha"
+    },
+    {
+      "id": 3,
+      "name": "Merjeme Bajrami"
+    }
+  ],
+  "courses": [
+    {
+      "code": "CS123",
+      "title": "Python"
+    },
+    {
+      "code": "CS162",
+      "title": "PostgreSQL"
+    }
+  ],
+  "enrollments": [
+    {
+      "student_id": 1,
+      "course_code": "CS123",
+      "grades": [
+        95.0,
+        88.0
+      ]
+    },
+    {
+      "student_id": 1,
+      "course_code": "CS162",
+      "grades": [
+        91.0
+      ]
+    },
+    {
+      "student_id": 2,
+      "course_code": "CS123",
+      "grades": [
+        76.0
+      ]
+    },
+    {
+      "student_id": 3,
+      "course_code": "CS162",
+      "grades": [
+        89.0
+      ]
+    }
+  ]
+}
